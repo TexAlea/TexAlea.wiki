@@ -18,7 +18,7 @@ Pour cela, certaines balises seront insérés dans le document LaTeX et seront r
 
 ## Utilisation
 
-* Télécharger le programme
+* Télécharger le [programme](https://github.com/TexAlea/TexAlea/archive/master.zip)
 * Ouvrir le fichier Jinja_stable.py
 * Sélectionner un modèle en tapant son numéro
 * Sélectionner le nombre de versions souhaitées
