@@ -24,7 +24,7 @@ Il ne faut pas écrire `\begin{document}` (ni `\end{document}`), le script va au
 Lorsqu'on souhaite personnaliser le fichier LaTeX, on peut écrire un fichier `preambule-perso.tex` qui sera inséré au début du document.
 
 # Question
-Pour générer des questions aléatoires, on peut commencer par utiliser des [[variables prédifinies|Variables prédifinies]] variables prédéfinies n et m dans le document exemple.tex :
+Pour générer des questions aléatoires, on peut commencer par utiliser des [[variables prédifinies|Variables prédifinies]] n et m dans le document exemple.tex :
 
 `Calculer : $<<n[0]>> \times <<m[0]>> = \ldots$`
 
@@ -73,6 +73,10 @@ Le corrigé est alors adapté en conséquence :
 ```
 %% set titre = 'Mon Titre'
 ```
+
+# Variables et fonctions prédéfinies
+
+Pour faciliter l'écriture des modèles, des [[variables prédéfinies|Variables prédéfinies]] et des [[fonctions prédéfinies|Fonctions prédéfinies]] sont disponibles.
 
 # Pour aller plus loin
 
