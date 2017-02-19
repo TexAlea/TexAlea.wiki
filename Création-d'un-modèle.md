@@ -1,4 +1,4 @@
-Un modèle est un fichier LaTeX contenant des balises qui seront remplacés dans le document final.
+Un modèle est un fichier LaTeX contenant des balises qui seront remplacés dans le document final. Plusieurs modèles sont déjà définis dans le répertoire `modele` du programme.
 
 # Syntaxe générale
 
