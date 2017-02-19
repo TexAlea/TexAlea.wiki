@@ -18,9 +18,10 @@ Pour cela, certaines balises seront insérés dans le document LaTeX et seront r
 
 ## Utilisation
 
-* Télécharger le [programme](https://github.com/TexAlea/TexAlea/archive/master.zip)
-* Ouvrir le fichier Jinja_stable.py
-* Sélectionner un modèle en tapant son numéro
-* Sélectionner le nombre de versions souhaitées
-* Le résultat se trouve dans le répertoire `fichiers_aleatoirises`
+* Télécharger l' [archive](https://github.com/TexAlea/TexAlea/archive/master.zip) contenant tous les fichiers nécessaires.
+* Ouvrir le fichier Jinja_stable.py.
+* Lancer son exécution _F5_.
+* Sélectionner un modèle en tapant son numéro.
+* Sélectionner le nombre de versions souhaitées.
+* Le résultat se trouve dans le répertoire `fichiers_aleatoirises`.
 
