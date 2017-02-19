@@ -10,3 +10,7 @@
 # Usage avancée
 
 * [[Fichier de personnalisation|personnalisation]]
+
+# Modèles
+
+* [[Modèles disponibles|Modèles]]
