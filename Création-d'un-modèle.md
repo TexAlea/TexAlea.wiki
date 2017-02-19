@@ -2,7 +2,7 @@ Un modèle est un fichier LaTeX contenant des balises qui seront remplacés dans
 
 # Syntaxe générale
 
-Le code interprété par TexAlea doit respecter la syntaxe suivante : 
+Le code interprété par TexAlea doit être balisé de la manière suivante : 
 
 * Bloc : `## Bloc ##`
 * Variables et calculs `<< N >>`
