@@ -51,6 +51,8 @@ Affiche la durée en mode mathématique au format HMS.
 
 ### ecriture_decimale(d,type)
 
+Renvoie le nombre décimale, une fraction décimale ou la somme de la partie entière et d'une fraction décimale.
+
 * `ecriture_decimale(3.57)` ou `ecriture_decimale(3.57,1)` => `\nombre{3.57}`
 * `ecriture_decimale(3.57,2)` => `\dfrac{\nombre{357}}{\nombre{100}}`
 * `ecriture_decimale(3.57,3)` => `3+\dfrac{\nombre{57}}{\nombre{100}}`
