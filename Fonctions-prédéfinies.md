@@ -48,3 +48,11 @@ Attention, le résultat est de type string
 Affiche la durée en mode mathématique au format HMS.
 
 `HMS(2,31,15)` => `$2~\text{h}~31~\text{min}~15~\text{s}$`
+
+### ecriture_decimale(d,type)
+
+* `ecriture_decimale(3.57)` ou `ecriture_decimale(3.57,1)` => `\nombre{3.57}`
+* `ecriture_decimale(3.57,2)` => `\dfrac{\nombre{357}}{\nombre{100}}`
+* `ecriture_decimale(3.57,3)` => `3+\dfrac{\nombre{57}}{\nombre{100}}`
+
+
