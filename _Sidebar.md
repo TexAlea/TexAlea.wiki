@@ -10,6 +10,7 @@
 # Usage avancée
 
 * [[Fichier de personnalisation|personnalisation]]
+* [[Variables créées dans le modèle|Variables créées dans le modèle]]
 
 # Modèles
 
