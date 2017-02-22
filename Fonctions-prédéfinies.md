@@ -57,4 +57,10 @@ Renvoie le nombre décimale, une fraction décimale ou la somme de la partie ent
 * `ecriture_decimale(3.57,2)` => `\dfrac{\nombre{357}}{\nombre{100}}`
 * `ecriture_decimale(3.57,3)` => `3+\dfrac{\nombre{57}}{\nombre{100}}`
 
+### rearrangement(l)
+
+Fournit une liste des l premiers nombres entiers dans un ordre aléatoire
+
+Exemple : `rearrangement(4)` => `(3,2,4,1)`
+
 
