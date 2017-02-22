@@ -1,5 +1,3 @@
-# Variables
-
 Pour personnaliser davantage un modèle, il est possible de créer des variables qui porteront un nom choisi et qui seront sauvegardées dans un dictionnaire `var`.
 
 ## alea(a,b,_nom_)
