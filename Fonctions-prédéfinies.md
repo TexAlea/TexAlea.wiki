@@ -57,14 +57,14 @@ Renvoie le nombre décimale, une fraction décimale ou la somme de la partie ent
 * `ecriture_decimale(3.57,2)` => `\dfrac{\nombre{357}}{\nombre{100}}`
 * `ecriture_decimale(3.57,3)` => `3+\dfrac{\nombre{57}}{\nombre{100}}`
 
-### rearrangement(l)
+### rearrangement(n)
 
-Fournit une liste des l premiers nombres entiers dans un ordre aléatoire
+Fournit une liste des n premiers nombres entiers dans un ordre aléatoire
 
 Exemple : `rearrangement(4)` => `(3,2,4,1)`
 
 
-### melanger(l)
+### melanger(liste)
 
 Mélange aléatoirement une liste et renvoit un chaine de caractère avec tous les éléments concaténés.
 
