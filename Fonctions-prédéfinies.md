@@ -64,3 +64,17 @@ Fournit une liste des l premiers nombres entiers dans un ordre aléatoire
 Exemple : `rearrangement(4)` => `(3,2,4,1)`
 
 
+### melanger(l)
+
+Mélange aléatoirement une liste et renvoit un chaine de caractère avec tous les éléments concaténés.
+
+```
+<<melanger(('La variable a est '~var['a']~'\\\\','La variable b est '~var['b']~'\\\\'))>>
+```
+Qui pourra donner comme résultat : `La variable a est 3\\ La variable b est 5\\` ou `La variable est 5\\ La variable b est 3\\`
+
+Remarques : 
+* Il faut 2 parenthèses ouvrantes est fermantes car l'argument de melanger est de type liste.
+* Le ~ permet de concaténer tous les éléments sous la forme d'une chaine de caractère.
+* Il faut doubler tous les slashs. On écrira `\\hfill` pour obtenir `\hfill` et `\\\\` pour obtenir `\\`.
+
