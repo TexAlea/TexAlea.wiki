@@ -80,10 +80,10 @@ Remarques :
 
 ### melangeritemize(liste)
 
-Mélange aléatoirement une liste et renvoit un environnement itemize avec tous les éléments.
+Mélange aléatoirement une liste et renvoie un environnement _itemize_ avec tous les éléments.
 
 ```
-<<melanger(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
+<<melangeritemize(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
 ```
 
 pourra donner
@@ -94,9 +94,27 @@ pourra donner
     \item La variable a est 3
 \end{itemize} 
 ```
+
+### melangeritemize(liste)
+
+Mélange aléatoirement une liste et renvoie un environnement _enumerate_ avec tous les éléments.
+
+```
+<<melangerenumerate(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
+```
+
+pourra donner
+
+```
+\begin{enumerate}
+    \item La variable b est 5
+    \item La variable a est 3
+\end{enumerate} 
+```
+
 ### melangernewline(liste)
 
-Mélange aléatoirement une liste et renvoit chaque élément sur une nouvelle ligne.
+Mélange aléatoirement une liste et renvoie chaque élément sur une nouvelle ligne.
 
 ```
 <<melanger(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
@@ -111,7 +129,7 @@ La variable a est 3
 
 ### melangerhfill(liste)
 
-Mélange aléatoirement une liste et renvoit tous les éléments séparés par hfill.
+Mélange aléatoirement une liste et renvoie tous les éléments séparés par _hfill_.
 
 ```
 <<melanger(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
