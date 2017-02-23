@@ -69,12 +69,57 @@ Exemple : `rearrangement(4)` => `(3,2,4,1)`
 Mélange aléatoirement une liste et renvoit un chaine de caractère avec tous les éléments concaténés.
 
 ```
-<<melanger(('La variable a est '~var['a']~'\\\\','La variable b est '~var['b']~'\\\\'))>>
+<<melanger(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
 ```
-Qui pourra donner comme résultat : `La variable a est 3\\ La variable b est 5\\` ou `La variable est 5\\ La variable b est 3\\`
+Qui pourra donner comme résultat : `La variable a est 3 La variable b est 5` ou `La variable est 5 La variable b est 3\\`
 
 Remarques : 
 * Il faut 2 parenthèses ouvrantes est fermantes car l'argument de melanger est de type liste.
 * Le ~ permet de concaténer tous les éléments sous la forme d'une chaine de caractère.
 * Il faut doubler tous les slashs. On écrira `\\hfill` pour obtenir `\hfill` et `\\\\` pour obtenir `\\`.
+
+### melangeritemize(liste)
+
+Mélange aléatoirement une liste et renvoit un environnement itemize avec tous les éléments.
+
+```
+<<melanger(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
+```
+
+pourra donner
+
+```
+\begin{itemize}
+    \item La variable b est 5
+    \item La variable a est 3
+\end{itemize} 
+```
+### melangernewline(liste)
+
+Mélange aléatoirement une liste et renvoit chaque élément sur une nouvelle ligne.
+
+```
+<<melanger(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
+```
+
+pourra donner
+
+```
+La variable b est 5\\
+La variable a est 3
+```
+
+### melangerhfill(liste)
+
+Mélange aléatoirement une liste et renvoit tous les éléments séparés par hfill.
+
+```
+<<melanger(('La variable a est '~var['a'],'La variable b est '~var['b']))>>
+```
+
+pourra donner
+
+```
+La variable b est 5 \hfill La variable a est 3
+```
 
