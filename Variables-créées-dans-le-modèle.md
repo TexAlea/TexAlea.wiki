@@ -1,4 +1,5 @@
 Pour personnaliser davantage un modèle, il est possible de créer des variables qui porteront un nom choisi et qui seront sauvegardées dans un dictionnaire `var`.
+Ces fonctions, si elles sont utilisées dans le modèle, doivent être effacées du corrigé (sinon de nouvelles valeurs aléatoires seront choisies).
 
 ## alea(a,b,_nom_)
 
